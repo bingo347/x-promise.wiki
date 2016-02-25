@@ -1,5 +1,3 @@
-# Promise.defer()
-
 ```javascript
 Promise.defer()
 ```
